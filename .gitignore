@@ -1,0 +1,32 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+
+# Logs
+*.log
+
+# Rider, Resharper
+.idea/
+*.DotSettings.user
+
+# EF Migrations
+Migrations/
+
+# npm / frontend (якщо будуть)
+node_modules/
+
+# Backup / temporary files
+*.backup
+*.tmp
+*.swp
+*.DS_Store
+
+# Publish output
+publish/
